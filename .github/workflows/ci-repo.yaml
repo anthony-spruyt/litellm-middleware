@@ -14,7 +14,7 @@ jobs:
       contents: "read"
     steps:
       - name: "Harden Runner"
-        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@afb52d9b0a0755e90d5d765b552b44608e88911b" # main
+        uses: "anthony-spruyt/repo-operator/.github/actions/harden-runner@8c650e95aef1e13fe406a82f700cd3c457703de9" # main
         with:
           disable-sudo-and-containers: true
           allowed-endpoints: >-
