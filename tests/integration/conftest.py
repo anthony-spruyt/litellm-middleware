@@ -208,6 +208,9 @@ def proxy(package_files, tmp_path_factory):
                 f"{work / 'fake_scanner.py'}:/it/fake_scanner.py:ro",
                 "-v",
                 f"{work / 'fake_auth.py'}:/app/fake_auth.py:ro",
+                # Same uid the cluster runs the proxy as.
+                "--user",
+                "65532:65532",
                 "--entrypoint",
                 "sh",
                 litellm_image(),
