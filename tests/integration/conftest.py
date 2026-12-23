@@ -208,7 +208,7 @@ def proxy(package_files, tmp_path_factory):
                 f"{work / 'fake_scanner.py'}:/it/fake_scanner.py:ro",
                 "-v",
                 f"{work / 'fake_auth.py'}:/app/fake_auth.py:ro",
-                # The image defaults to root; the cluster runs it as this uid.
+                # Same uid the cluster runs the proxy as.
                 "--user",
                 "65532:65532",
                 "--entrypoint",
