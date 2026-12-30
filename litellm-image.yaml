@@ -1,2 +1,2 @@
 # renovate: datasource=docker depName=ghcr.io/berriai/litellm
-image: "ghcr.io/berriai/litellm:1.110.4@sha256:b24ca460c3793d8122b530a6fc569f73b9017e049b21681c13571a9501d11d4e"
+image: "ghcr.io/berriai/litellm:1.115.0@sha256:985c86adab944dc7d8dc88ff8a1b8d325c221b196c965ab1747f29eb5a33fc07"
